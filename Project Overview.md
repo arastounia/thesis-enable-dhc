@@ -27,7 +27,7 @@ The goal is to facilitate strategic decision-making in early project phases by p
 - **Multi-Criteria Evaluation**  
   Optional weighting-based assessments reflecting stakeholder priorities.
 
-- **Visualization & Export Tools** *(planned)*  
+- **Visualization & Export Tools**  
   Charts, comparisons, and exportable summaries for investment discussions.
 
 ---
