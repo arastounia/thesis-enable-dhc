@@ -30,8 +30,4 @@ The goal is to facilitate strategic decision-making in early project phases by p
 - **Visualization & Export Tools** *(planned)*  
   Charts, comparisons, and exportable summaries for investment discussions.
 
-## Context
-
-The tool aligns with the broader goals of ENABLE DHC by improving transparency, supporting informed decision-making, and helping cities plan their pathways toward efficient, low-carbon district heating systems.
-
 ---
