@@ -1,33 +1,34 @@
-# Project Overview
+# District Heating Modernization Assessment Tool
 
-This thesis is conducted within the EU-funded **ENABLE DHC** project, which supports European cities and regions in transitioning their District Heating and Cooling (DHC) systems toward greater sustainability and climate neutrality. Within **Task T3.1 – Strategic Investment Planning**, the thesis focuses on developing a user-friendly, modular Python-based tool for early-stage techno-economic assessment of district heating modernization scenarios.
+A modular Python tool for municipalities, utilities, and energy planners comparing district heating investments at the early planning stage.
 
-## Objectives
+**Mehrdad Arastounia** · MSc in Sustainable Energy Systems · University of Applied Sciences Upper Austria
 
-The tool is designed to support planners, municipalities, and utility partners in evaluating multiple modernization pathways, including:
+## Project overview
 
-- Integration of renewable energy sources  
-- Deployment of decentralized supply units  
-- Supply temperature reduction strategies  
-- Network extensions and infrastructure upgrades  
+I developed this tool for my master's thesis within **ENABLE DHC**, an EU-funded project that supports the transition to climate-neutral district heating and cooling. My thesis contributed to **Task T3.1 – Strategic Investment Planning**.
 
-The goal is to facilitate strategic decision-making in early project phases by providing an accessible, transparent, and adaptable modeling framework.
+The tool helps planners explore questions such as whether connecting neighboring networks could reduce emissions and how much additional investment the connection would require.
 
-## Core Features
+## Modernization options
 
-- **Scenario Input Interface**  
-  User-defined parameters such as energy mix, cost assumptions, demand variations, and infrastructure options.
+- Integrate renewable heat sources.
+- Add decentralized heat supply units.
+- Reduce network supply temperatures.
+- Extend, interconnect, or upgrade existing networks.
 
-- **Techno-Economic Calculation Module**  
-  Estimation of CAPEX, OPEX, and energy-flow metrics.
+## Assessment workflow
 
-- **Modular Architecture**  
-  Easily extendable for different city contexts or additional use cases.
+| Stage | What the planner can do |
+| --- | --- |
+| Define scenarios | Set a baseline and specify the supply mix, heat demand, cost assumptions, and infrastructure changes for each alternative. |
+| Assess performance | Estimate energy flows, capital expenditure (CAPEX), and operating expenditure (OPEX). |
+| Compare trade-offs | Review primary energy savings, renewable energy generation, greenhouse gas emissions, and investment side by side. |
+| Rank alternatives | Optionally use the Analytic Hierarchy Process (AHP) to weight criteria and TOPSIS to rank scenarios against those priorities. |
+| Share findings | Review scenario charts, export spreadsheet summaries for investment discussions, and use JSON outputs for further analysis. |
 
-- **Multi-Criteria Evaluation**  
-  Optional weighting-based assessments reflecting stakeholder priorities.
+## My contribution
 
-- **Visualization & Export Tools**  
-  Charts, comparisons, and exportable summaries for investment discussions.
+I designed and implemented the Python modules for scenario assessment, indicator calculation, multi-criteria ranking, and reporting. I also wrote a step-by-step guide for running the tool and reviewing its outputs.
 
----
+This repository contains the project overview. The source code and case-study data are private.
